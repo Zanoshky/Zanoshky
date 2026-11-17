@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://phosphor.zanoski.com"><img src="assets/app-phosphor.svg" width="405" alt="Phosphor. A terminal launcher for Android. On Google Play. phosphor.zanoski.com"></a>
   <a href="https://hyprtile.zanoski.com"><img src="assets/app-hyprtile.svg" width="405" alt="Hyprtile. A tiling desktop for your Android home screen. hyprtile.zanoski.com"></a>
-  <a href="https://firewall.zanoski.com"><img src="assets/app-firewall.svg" width="405" alt="Firewall. Block a domain in every app. Phones and Android TV. firewall.zanoski.com"></a>
+  <a href="https://firewall.zanoski.com"><img src="assets/app-firewall.svg" width="405" alt="Firewall. Block a domain in every app. firewall.zanoski.com"></a>
   <a href="https://run-skellybon-run.zanoski.com"><img src="assets/app-skellybon.svg" width="405" alt="Run Skellybon Run. A free Android dungeon runner. run-skellybon-run.zanoski.com"></a>
   <a href="https://survive.zanoski.com"><img src="assets/app-boomshell.svg" width="405" alt="Boom Shell. Top down zombie survival in your browser. survive.zanoski.com"></a>
   <a href="https://survival-guide.zanoski.com"><img src="assets/app-manual.svg" width="405" alt="Field Manual. Offline survival manual. survival-guide.zanoski.com"></a>
@@ -25,11 +25,11 @@
 
 <p align="center">
   <b>On Google Play</b><br><br>
-  <b>Firewall</b> blocks a domain in every app, no root needed. Phones and Android TV. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.firewall">Google Play</a> · <a href="https://zanoshky.github.io/firewall-app/">Guide</a><br>
+  <b>Firewall</b> blocks a domain in every app, no root needed. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.firewall">Google Play</a> · <a href="https://zanoshky.github.io/firewall-app/">Guide</a><br>
   <b>Hush Hour</b> plays sleep sounds and white noise, offline. Phones and Android TV. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.hushhour">Google Play</a> · <a href="https://zanoshky.github.io/hush-hour-app/">Guide</a><br>
-  <b>Pure Peek</b> opens any file offline: photos, PDF, tables, code. Phones and Android TV. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.purepeek">Google Play</a> · <a href="https://zanoshky.github.io/pure-peek-app/">Guide</a><br>
-  <b>Neat Nest</b> is a text editor that views, tidies and compares JSON. Phones and Android TV. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.neatnest">Google Play</a> · <a href="https://zanoshky.github.io/neat-nest-app/">Guide</a><br>
-  <b>Fileglow</b> is a file manager that wears your launcher's theme. Phones and Android TV. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.fileglow">Google Play</a> · <a href="https://zanoshky.github.io/fileglow-app/">Guide</a><br>
+  <b>Pure Peek</b> opens any file offline: photos, PDF, tables, code. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.purepeek">Google Play</a> · <a href="https://zanoshky.github.io/pure-peek-app/">Guide</a><br>
+  <b>Neat Nest</b> is a text editor that views, tidies and compares JSON. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.neatnest">Google Play</a> · <a href="https://zanoshky.github.io/neat-nest-app/">Guide</a><br>
+  <b>Fileglow</b> is a file manager that wears your launcher's theme. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.fileglow">Google Play</a> · <a href="https://zanoshky.github.io/fileglow-app/">Guide</a><br>
   <b>First Flow</b> is gentle yoga for beginners, 20 poses in about 20 minutes. Phones and Android TV. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.firstflow">Google Play</a> · <a href="https://zanoshky.github.io/first-flow-app/">Guide</a><br>
   <b>Breath Switch</b> guides nostril breathing for calm, sleep or focus. Phones and Android TV. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.breathswitch">Google Play</a> · <a href="https://zanoshky.github.io/breath-switch-app/">Guide</a><br>
   <b>Keyglow</b> is a keyboard that takes its look from Hyprtile or Phosphor. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.keyglow">Google Play</a> · <a href="https://zanoshky.github.io/keyglow-keyboard/">Guide</a><br>
