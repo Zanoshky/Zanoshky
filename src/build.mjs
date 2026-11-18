@@ -574,10 +574,10 @@ const BOOT = [
   ["hyprtile", "hyprtile.zanoski.com"],
   ["firewall", "firewall.zanoski.com"],
   ["skellybon", "run-skellybon-run.zanoski.com"],
-  ["boomshell", "survive.zanoski.com"],
+  ["twoshells", "twoshellshome.zanoski.com"],
   ["manual", "survival-guide.zanoski.com"],
   ["zell", "gitlab.com/Zanoshky"],
-  ["apps", "11 found"],
+  ["apps", "23 found"],
 ];
 
 const right0 = (narrow) => (narrow ? "github" : "github.com/Zanoshky");
@@ -685,7 +685,7 @@ function hero({ narrow, H = 900 }) {
 
   // a shell panel and the sky, on the right on desktop and below on a phone
   const shellCmd = "ls ~/apps";
-  const apps = [["phosphor", "hyprtile", "firewall"], ["skellybon", "boomshell", "manual"], ["zell", "games", "piggy"], ["devtoolbox", "skipper", "weky"]];
+  const apps = [["phosphor", "hyprtile", "firewall"], ["steward", "netglow", "alpenpass"], ["helmpass", "playpulse", "skellybon"], ["twoshells", "manual", "zell"], ["games", "piggy", "weky"]];
   let sx, sy, sw, skyRows;
   if (narrow) {
     sx = pad; sw = W - 2 * pad;
@@ -747,7 +747,7 @@ function whoami({ narrow, H: HH }) {
     ["base", "Zagreb, Croatia"],
     ["work", "I design, build and run small, fast", "products from start to finish."],
     ["stack", "Kotlin · Go · TypeScript · React", "Next.js · NestJS · Unity"],
-    ["apps", "11 on Google Play"],
+    ["apps", "15 on Google Play"],
     ["site", "zanoski.com"],
     ["code", "most of it lives on gitlab.com/Zanoshky"],
   ];
@@ -757,7 +757,7 @@ function whoami({ narrow, H: HH }) {
   const W = narrow ? 400 : 830;
   const logoN = narrow ? 13 : 15;
   const H = narrow ? 120 + logoN * 10 + (lines + 5) * probe.ch * 1.3 : 64 + Math.max(logoN * 2 * probe.ch * 0.5, (lines + 4) * probe.ch * 1.3) + 26;
-  const s = new Svg(W, Math.round(HH || H), { fs, title: "whoami: Marko Zanoški, software architect and digital craftsman in Zagreb, Croatia. Stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. 11 apps on Google Play. Site zanoski.com, most code on gitlab.com/Zanoshky." });
+  const s = new Svg(W, Math.round(HH || H), { fs, title: "whoami: Marko Zanoški, software architect and digital craftsman in Zagreb, Croatia. Stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. 15 apps on Google Play. Site zanoski.com, most code on gitlab.com/Zanoshky." });
   const { cw, ch } = s;
   const close = screen(s);
   s.add(rain(s, { density: 0.3, seed: 8 }));
@@ -834,16 +834,40 @@ const CARDS = [
     stack: "local vpn · dns over https", icon: "firewall.png",
   },
   {
+    id: "steward", name: "Steward", tag: "android", domain: "steward.zanoski.com",
+    tagline: "Your flight live on the lock screen",
+    facts: ["Gate, delays and boarding alerts", "Add a flight without typing", "On Google Play"],
+    stack: "kotlin", icon: "steward.png",
+  },
+  {
+    id: "netglow", name: "Netglow", tag: "android", domain: "netglow.zanoski.com",
+    tagline: "Who is on your Wi-Fi",
+    facts: ["Free unlimited scans", "Camera check", "No ads, no account"],
+    stack: "kotlin", icon: "netglow.png",
+  },
+  {
+    id: "alpenpass", name: "Alpen Pass", tag: "android", domain: "alpenpass.zanoski.com",
+    tagline: "Austrian citizenship test practice",
+    facts: ["Over 1000 questions", "10 languages", "Offline, no account, no ads"],
+    stack: "kotlin", icon: "alpenpass.png",
+  },
+  {
+    id: "helmpass", name: "Helm Pass", tag: "android", domain: "helmpass.zanoski.com",
+    tagline: "Croatian boat licence B practice",
+    facts: ["Oral exam practice", "Chart tasks and knots", "Fully offline, no account"],
+    stack: "kotlin", icon: "helmpass.png",
+  },
+  {
     id: "skellybon", name: "Run Skellybon Run", tag: "game", domain: "run-skellybon-run.zanoski.com",
     tagline: "A free Android dungeon runner",
     facts: ["On Google Play", "Free to play", "No account needed"],
     stack: "android", icon: "skellybon.png",
   },
   {
-    id: "boomshell", name: "Boom Shell", tag: "game", domain: "survive.zanoski.com",
-    tagline: "Top down zombie survival",
-    facts: ["Plays in your browser", "Six branch skill tree", "A perk for every run home"],
-    stack: "unity · webgl", icon: "boomshell.png",
+    id: "twoshells", name: "Two Shells Home", tag: "game", domain: "twoshellshome.zanoski.com",
+    tagline: "Top down zombie survival on Steam",
+    facts: ["On Steam 1 December 2026", "Six branch skill tree", "A perk for every run home"],
+    stack: "unity · steam", icon: "twoshellshome.png",
   },
   {
     id: "manual", name: "Field Manual", tag: "web", domain: "survival-guide.zanoski.com",
@@ -860,7 +884,7 @@ const CARDS = [
   {
     id: "zanoski", name: "zanoski.com", tag: "home", domain: "zanoski.com",
     tagline: "Things I built and keep running",
-    facts: ["11 apps, each live and maintained", "55 games, 35 developer tools", "Piggy, Skipper, Weky and more"],
+    facts: ["23 projects, each live and maintained", "69 games, 44 developer tools", "Piggy, Weky, Play Pulse and more"],
     stack: "next.js · one grid", mosaic: diamond(19),
   },
 ];

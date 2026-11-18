@@ -8,7 +8,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/whoami-narrow.svg">
-    <img src="assets/whoami.svg" width="830" alt="whoami. name: Marko Zanoški. role: software architect and digital craftsman. base: Zagreb, Croatia. stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. apps: 11 on Google Play. site: zanoski.com. code: most of it lives on gitlab.com/Zanoshky.">
+    <img src="assets/whoami.svg" width="830" alt="whoami. name: Marko Zanoški. role: software architect and digital craftsman. base: Zagreb, Croatia. stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. apps: 15 on Google Play. site: zanoski.com. code: most of it lives on gitlab.com/Zanoshky.">
   </picture>
 </p>
 
@@ -16,15 +16,23 @@
   <a href="https://phosphor.zanoski.com"><img src="assets/app-phosphor.svg" width="405" alt="Phosphor. A terminal launcher for Android. On Google Play. phosphor.zanoski.com"></a>
   <a href="https://hyprtile.zanoski.com"><img src="assets/app-hyprtile.svg" width="405" alt="Hyprtile. A tiling desktop for your Android home screen. hyprtile.zanoski.com"></a>
   <a href="https://firewall.zanoski.com"><img src="assets/app-firewall.svg" width="405" alt="Firewall. Block a domain in every app. firewall.zanoski.com"></a>
+  <a href="https://steward.zanoski.com"><img src="assets/app-steward.svg" width="405" alt="Steward. Your flight live on the lock screen. On Google Play. steward.zanoski.com"></a>
+  <a href="https://netglow.zanoski.com"><img src="assets/app-netglow.svg" width="405" alt="Netglow. Who is on your Wi-Fi. On Google Play. netglow.zanoski.com"></a>
+  <a href="https://alpenpass.zanoski.com"><img src="assets/app-alpenpass.svg" width="405" alt="Alpen Pass. Austrian citizenship test practice. On Google Play. alpenpass.zanoski.com"></a>
+  <a href="https://helmpass.zanoski.com"><img src="assets/app-helmpass.svg" width="405" alt="Helm Pass. Croatian boat licence B practice. On Google Play. helmpass.zanoski.com"></a>
   <a href="https://run-skellybon-run.zanoski.com"><img src="assets/app-skellybon.svg" width="405" alt="Run Skellybon Run. A free Android dungeon runner. run-skellybon-run.zanoski.com"></a>
-  <a href="https://survive.zanoski.com"><img src="assets/app-boomshell.svg" width="405" alt="Boom Shell. Top down zombie survival in your browser. survive.zanoski.com"></a>
+  <a href="https://twoshellshome.zanoski.com"><img src="assets/app-twoshells.svg" width="405" alt="Two Shells Home. Top down zombie survival on Steam. twoshellshome.zanoski.com"></a>
   <a href="https://survival-guide.zanoski.com"><img src="assets/app-manual.svg" width="405" alt="Field Manual. Offline survival manual. survival-guide.zanoski.com"></a>
   <a href="https://gitlab.com/Zanoshky"><img src="assets/app-zell.svg" width="405" alt="zell. One command for everything under ~/coding. On GitLab."></a>
-  <a href="https://zanoski.com"><img src="assets/app-zanoski.svg" width="405" alt="zanoski.com. Things I built and keep running. 11 apps."></a>
+  <a href="https://zanoski.com"><img src="assets/app-zanoski.svg" width="405" alt="zanoski.com. Things I built and keep running. 23 projects."></a>
 </p>
 
 <p align="center">
   <b>On Google Play</b><br><br>
+  <b>Steward</b> keeps your flight live on the lock screen: gate, delays and boarding. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.steward">Google Play</a> · <a href="https://steward.zanoski.com">Site</a><br>
+  <b>Netglow</b> shows who is on your Wi-Fi and checks for cameras. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.netglow">Google Play</a> · <a href="https://netglow.zanoski.com">Site</a><br>
+  <b>Alpen Pass</b> practises the Austrian citizenship test, offline. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.alpenpass">Google Play</a> · <a href="https://alpenpass.zanoski.com">Site</a><br>
+  <b>Helm Pass</b> practises the Croatian boat licence B exam, offline. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.helmpass">Google Play</a> · <a href="https://helmpass.zanoski.com">Site</a><br>
   <b>Firewall</b> blocks a domain in every app, no root needed. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.firewall">Google Play</a> · <a href="https://zanoshky.github.io/firewall-app/">Guide</a><br>
   <b>Hush Hour</b> plays sleep sounds and white noise, offline. Phones and Android TV. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.hushhour">Google Play</a> · <a href="https://zanoshky.github.io/hush-hour-app/">Guide</a><br>
   <b>Pure Peek</b> opens any file offline: photos, PDF, tables, code. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.purepeek">Google Play</a> · <a href="https://zanoshky.github.io/pure-peek-app/">Guide</a><br>
@@ -35,6 +43,12 @@
   <b>Keyglow</b> is a keyboard that takes its look from Hyprtile or Phosphor. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.keyglow">Google Play</a> · <a href="https://zanoshky.github.io/keyglow-keyboard/">Guide</a><br>
   <b>Hyprtile</b> turns your home screen into a tiling desktop. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.hyprtile">Google Play</a> · <a href="https://zanoshky.github.io/hyprtile-launcher/">Guide</a><br>
   <b>Phosphor</b> is a terminal home and lock screen. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.phosphor">Google Play</a> · <a href="https://zanoshky.github.io/phosphor-launcher/">Guide</a>
+</p>
+
+<p align="center">
+  <b>On Steam and the App Store</b><br><br>
+  <b>Two Shells Home</b> is a top down zombie survival game, out on Steam on 1 December 2026. <a href="https://store.steampowered.com/app/5578490/">Steam</a> · <a href="https://twoshellshome.zanoski.com">Site</a><br>
+  <b>Play Pulse</b> puts your Google Play sales in the Mac menu bar. <a href="https://apps.apple.com/app/id6834106167">App Store</a> · <a href="https://pulse.zanoski.com">Site</a>
 </p>
 
 <p align="center">
