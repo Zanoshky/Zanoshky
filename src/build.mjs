@@ -747,7 +747,7 @@ function whoami({ narrow, H: HH }) {
     ["base", "Zagreb, Croatia"],
     ["work", "I design, build and run small, fast", "products from start to finish."],
     ["stack", "Kotlin · Go · TypeScript · React", "Next.js · NestJS · Unity"],
-    ["apps", "15 on Google Play"],
+    ["apps", "21 on Google Play"],
     ["site", "zanoski.com"],
     ["code", "most of it lives on gitlab.com/Zanoshky"],
   ];
@@ -757,7 +757,7 @@ function whoami({ narrow, H: HH }) {
   const W = narrow ? 400 : 830;
   const logoN = narrow ? 13 : 15;
   const H = narrow ? 120 + logoN * 10 + (lines + 5) * probe.ch * 1.3 : 64 + Math.max(logoN * 2 * probe.ch * 0.5, (lines + 4) * probe.ch * 1.3) + 26;
-  const s = new Svg(W, Math.round(HH || H), { fs, title: "whoami: Marko Zanoški, software architect and digital craftsman in Zagreb, Croatia. Stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. 15 apps on Google Play. Site zanoski.com, most code on gitlab.com/Zanoshky." });
+  const s = new Svg(W, Math.round(HH || H), { fs, title: "whoami: Marko Zanoški, software architect and digital craftsman in Zagreb, Croatia. Stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. 21 apps on Google Play. Site zanoski.com, most code on gitlab.com/Zanoshky." });
   const { cw, ch } = s;
   const close = screen(s);
   s.add(rain(s, { density: 0.3, seed: 8 }));
@@ -866,7 +866,7 @@ const CARDS = [
   {
     id: "twoshells", name: "Two Shells Home", tag: "game", domain: "twoshellshome.zanoski.com",
     tagline: "Top down zombie survival on Steam",
-    facts: ["On Steam 1 December 2026", "Six branch skill tree", "A perk for every run home"],
+    facts: ["On Steam 6 December 2026", "Six branch skill tree", "A perk for every run home"],
     stack: "unity · steam", icon: "twoshellshome.png",
   },
   {

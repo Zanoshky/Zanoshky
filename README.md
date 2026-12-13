@@ -8,7 +8,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/whoami-narrow.svg">
-    <img src="assets/whoami.svg" width="830" alt="whoami. name: Marko Zanoški. role: software architect and digital craftsman. base: Zagreb, Croatia. stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. apps: 15 on Google Play. site: zanoski.com. code: most of it lives on gitlab.com/Zanoshky.">
+    <img src="assets/whoami.svg" width="830" alt="whoami. name: Marko Zanoški. role: software architect and digital craftsman. base: Zagreb, Croatia. stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. apps: 21 on Google Play. site: zanoski.com. code: most of it lives on gitlab.com/Zanoshky.">
   </picture>
 </p>
 
@@ -29,6 +29,13 @@
 
 <p align="center">
   <b>On Google Play</b><br><br>
+  <b>Play Pulse for Android</b> sends live sale, refund, review and crash alerts for your Google Play apps. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.playpulse">Google Play</a> · <a href="https://pulse.zanoski.com">Site</a><br>
+  <b>Bloat Ban</b> removes system apps and bloatware, no root. No PC on Android 12 and up. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bloatban">Google Play</a> · <a href="https://bloatban.zanoski.com">Site</a><br>
+  <b>Bookglow</b> reads books, feeds and podcasts, or reads them aloud, in one calm library. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bookglow">Google Play</a> · <a href="https://bookglow.zanoski.com">Site</a><br>
+  <b>Gameglow</b> cleans app caches and shows ping, jitter, RAM and FPS in games. <a href="https://zanoshky.github.io/gameglow-app/">Guide</a><br>
+  <b>Chess Pass</b> drills chess openings at your level, offline, no ads, pay once. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.chesspass">Google Play</a> · <a href="https://chesspass.zanoski.com">Site</a><br>
+  <b>Pawn Parlor</b> is 66 board and card games in one app, free against bots with no ads. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.pawnparlor">Google Play</a> · <a href="https://games.zanoski.com">Site</a><br>
+  <b>Run Skellybon Run</b> is a free Android dungeon runner. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.runskellybonrun">Google Play</a> · <a href="https://run-skellybon-run.zanoski.com">Site</a><br>
   <b>Steward</b> keeps your flight live on the lock screen: gate, delays and boarding. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.steward">Google Play</a> · <a href="https://steward.zanoski.com">Site</a><br>
   <b>Netglow</b> shows who is on your Wi-Fi and checks for cameras. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.netglow">Google Play</a> · <a href="https://netglow.zanoski.com">Site</a><br>
   <b>Alpen Pass</b> practises the Austrian citizenship test, offline. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.alpenpass">Google Play</a> · <a href="https://alpenpass.zanoski.com">Site</a><br>
@@ -47,8 +54,8 @@
 
 <p align="center">
   <b>On Steam and the App Store</b><br><br>
-  <b>Two Shells Home</b> is a top down zombie survival game, out on Steam on 1 December 2026. <a href="https://store.steampowered.com/app/5578490/">Steam</a> · <a href="https://twoshellshome.zanoski.com">Site</a><br>
-  <b>Play Pulse</b> puts your Google Play sales in the Mac menu bar. <a href="https://apps.apple.com/app/id6834106167">App Store</a> · <a href="https://pulse.zanoski.com">Site</a>
+  <b>Two Shells Home</b> is a top down zombie survival game, out on Steam since 6 December 2026. <a href="https://store.steampowered.com/app/5578490/">Steam</a> · <a href="https://twoshellshome.zanoski.com">Site</a><br>
+  <b>Play Pulse</b> puts your Google Play sales in the Mac menu bar, and on iPhone, iPad and Android. <a href="https://apps.apple.com/app/id6834106167">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.zanoshky.playpulse">Google Play</a> · <a href="https://pulse.zanoski.com">Site</a>
 </p>
 
 <p align="center">
