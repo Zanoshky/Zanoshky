@@ -31,7 +31,7 @@
   <b>On Google Play</b><br><br>
   <b>Play Pulse for Android</b> sends live sale, refund, review and crash alerts for your Google Play apps. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.playpulse">Google Play</a> · <a href="https://pulse.zanoski.com">Site</a><br>
   <b>Bloat Ban</b> removes system apps and bloatware, no root. No PC on Android 12 and up. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bloatban">Google Play</a> · <a href="https://bloatban.zanoski.com">Site</a><br>
-  <b>Bookglow</b> reads books, feeds and podcasts, or reads them aloud, in one calm library. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bookglow">Google Play</a> · <a href="https://bookglow.zanoski.com">Site</a><br>
+  <b>Bookglow</b> reads books, feeds and podcasts, or reads them aloud, in one calm library. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bookglow">Google Play</a> · <a href="https://apps.apple.com/app/id6847988377">App Store</a> · <a href="https://bookglow.zanoski.com">Site</a><br>
   <b>Gameglow</b> cleans app caches and shows ping, jitter, RAM and FPS in games. <a href="https://zanoshky.github.io/gameglow-app/">Guide</a> · In review on Google Play.<br>
   <b>Chess Pass</b> drills chess openings at your level, offline, no ads, pay once. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.chesspass">Google Play</a> · <a href="https://chesspass.zanoski.com">Site</a><br>
   <b>Pawn Parlor</b> is 66 board and card games in one app, free against bots with no ads. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.pawnparlor">Google Play</a> · <a href="https://games.zanoski.com">Site</a><br>
