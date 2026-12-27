@@ -35,6 +35,7 @@
   <b>Gameglow</b> cleans app caches and shows ping, jitter, RAM and FPS in games. <a href="https://zanoshky.github.io/gameglow-app/">Guide</a> · In review on Google Play.<br>
   <b>Chess Pass</b> drills chess openings at your level, offline, no ads, pay once. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.chesspass">Google Play</a> · <a href="https://chesspass.zanoski.com">Site</a><br>
   <b>Pawn Parlor</b> is 66 board and card games in one app, free against bots with no ads. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.pawnparlor">Google Play</a> · <a href="https://games.zanoski.com">Site</a><br>
+  <b>Lorry Down</b> is a modern war strategy game, free and offline against the computer. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.lorrydown">Google Play</a> · <a href="https://lorrydown.zanoski.com">Site</a><br>
   <b>Run Skellybon Run</b> is a free Android dungeon runner. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.runskellybonrun">Google Play</a> · <a href="https://run-skellybon-run.zanoski.com">Site</a><br>
   <b>Steward</b> keeps your flight live on the lock screen: gate, delays and boarding. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.steward">Google Play</a> · <a href="https://steward.zanoski.com">Site</a><br>
   <b>Netglow</b> shows who is on your Wi-Fi and checks for cameras. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.netglow">Google Play</a> · <a href="https://netglow.zanoski.com">Site</a><br>
