@@ -24,7 +24,7 @@
   <a href="https://twoshellshome.zanoski.com"><img src="assets/app-twoshells.svg" width="405" alt="Two Shells Home. Top down zombie survival on Steam. twoshellshome.zanoski.com"></a>
   <a href="https://survival-guide.zanoski.com"><img src="assets/app-manual.svg" width="405" alt="Field Manual. Offline survival manual. survival-guide.zanoski.com"></a>
   <a href="https://gitlab.com/Zanoshky"><img src="assets/app-zell.svg" width="405" alt="zell. One command for everything under ~/coding. On GitLab."></a>
-  <a href="https://zanoski.com"><img src="assets/app-zanoski.svg" width="405" alt="zanoski.com. Things I built and keep running. 30 projects."></a>
+  <a href="https://zanoski.com"><img src="assets/app-zanoski.svg" width="405" alt="zanoski.com. Things I built and keep running. 31 projects."></a>
 </p>
 
 <p align="center">
@@ -34,6 +34,7 @@
   <b>Bookglow</b> reads books, feeds and podcasts, or reads them aloud, in one calm library. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bookglow">Google Play</a> · <a href="https://apps.apple.com/app/id6847988377">App Store</a> · <a href="https://bookglow.zanoski.com">Site</a><br>
   <b>Gameglow</b> cleans app caches and shows ping, jitter, RAM and FPS in games. <a href="https://zanoshky.github.io/gameglow-app/">Guide</a> · <a href="https://play.google.com/store/apps/details?id=com.zanoshky.gameglow">Google Play</a><br>
   <b>Tuneglow</b> is an equalizer that finds the app that plays and sets film, music, podcast or game sound by itself. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.tuneglow">Google Play</a> · <a href="https://tuneglow.zanoski.com">Site</a><br>
+  <b>Anon Web</b> is a private web browser that blocks ads and trackers and never asks for your camera. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.anonymousatlas">Google Play</a> · <a href="https://zanoshky.github.io/anonymous-atlas-app/">Guide</a><br>
   <b>Chess Pass</b> drills chess openings at your level, offline, no ads, pay once. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.chesspass">Google Play</a> · <a href="https://chesspass.zanoski.com">Site</a><br>
   <b>Pawn Parlor</b> is 66 board and card games in one app, free against bots with no ads. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.pawnparlor">Google Play</a> · <a href="https://games.zanoski.com">Site</a><br>
   <b>Lorry Down</b> is a modern war strategy game, free and offline against the computer. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.lorrydown">Google Play</a> · <a href="https://lorrydown.zanoski.com">Site</a><br>
