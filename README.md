@@ -8,7 +8,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/whoami-narrow.svg">
-    <img src="assets/whoami.svg" width="830" alt="whoami. name: Marko Zanoški. role: software architect and digital craftsman. base: Zagreb, Croatia. stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. apps: 20 on Google Play. site: zanoski.com. code: most of it lives on gitlab.com/Zanoshky.">
+    <img src="assets/whoami.svg" width="830" alt="whoami. name: Marko Zanoški. role: software architect and digital craftsman. base: Zagreb, Croatia. stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. apps: 24 on Google Play. site: zanoski.com. code: most of it lives on gitlab.com/Zanoshky.">
   </picture>
 </p>
 
@@ -24,7 +24,7 @@
   <a href="https://twoshellshome.zanoski.com"><img src="assets/app-twoshells.svg" width="405" alt="Two Shells Home. Top down zombie survival on Steam. twoshellshome.zanoski.com"></a>
   <a href="https://survival-guide.zanoski.com"><img src="assets/app-manual.svg" width="405" alt="Field Manual. Offline survival manual. survival-guide.zanoski.com"></a>
   <a href="https://gitlab.com/Zanoshky"><img src="assets/app-zell.svg" width="405" alt="zell. One command for everything under ~/coding. On GitLab."></a>
-  <a href="https://zanoski.com"><img src="assets/app-zanoski.svg" width="405" alt="zanoski.com. Things I built and keep running. 23 projects."></a>
+  <a href="https://zanoski.com"><img src="assets/app-zanoski.svg" width="405" alt="zanoski.com. Things I built and keep running. 30 projects."></a>
 </p>
 
 <p align="center">
@@ -32,7 +32,8 @@
   <b>Play Pulse for Android</b> sends live sale, refund, review and crash alerts for your Google Play apps. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.playpulse">Google Play</a> · <a href="https://pulse.zanoski.com">Site</a><br>
   <b>Bloat Ban</b> removes system apps and bloatware, no root. No PC on Android 12 and up. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bloatban">Google Play</a> · <a href="https://bloatban.zanoski.com">Site</a><br>
   <b>Bookglow</b> reads books, feeds and podcasts, or reads them aloud, in one calm library. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bookglow">Google Play</a> · <a href="https://apps.apple.com/app/id6847988377">App Store</a> · <a href="https://bookglow.zanoski.com">Site</a><br>
-  <b>Gameglow</b> cleans app caches and shows ping, jitter, RAM and FPS in games. <a href="https://zanoshky.github.io/gameglow-app/">Guide</a> · In review on Google Play.<br>
+  <b>Gameglow</b> cleans app caches and shows ping, jitter, RAM and FPS in games. <a href="https://zanoshky.github.io/gameglow-app/">Guide</a> · <a href="https://play.google.com/store/apps/details?id=com.zanoshky.gameglow">Google Play</a><br>
+  <b>Tuneglow</b> is an equalizer that finds the app that plays and sets film, music, podcast or game sound by itself. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.tuneglow">Google Play</a> · <a href="https://tuneglow.zanoski.com">Site</a><br>
   <b>Chess Pass</b> drills chess openings at your level, offline, no ads, pay once. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.chesspass">Google Play</a> · <a href="https://chesspass.zanoski.com">Site</a><br>
   <b>Pawn Parlor</b> is 66 board and card games in one app, free against bots with no ads. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.pawnparlor">Google Play</a> · <a href="https://games.zanoski.com">Site</a><br>
   <b>Lorry Down</b> is a modern war strategy game, free and offline against the computer. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.lorrydown">Google Play</a> · <a href="https://lorrydown.zanoski.com">Site</a><br>

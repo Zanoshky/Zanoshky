@@ -577,7 +577,7 @@ const BOOT = [
   ["twoshells", "twoshellshome.zanoski.com"],
   ["manual", "survival-guide.zanoski.com"],
   ["zell", "gitlab.com/Zanoshky"],
-  ["apps", "23 found"],
+  ["apps", "30 found"],
 ];
 
 const right0 = (narrow) => (narrow ? "github" : "github.com/Zanoshky");
@@ -747,7 +747,7 @@ function whoami({ narrow, H: HH }) {
     ["base", "Zagreb, Croatia"],
     ["work", "I design, build and run small, fast", "products from start to finish."],
     ["stack", "Kotlin · Go · TypeScript · React", "Next.js · NestJS · Unity"],
-    ["apps", "20 on Google Play"],
+    ["apps", "24 on Google Play"],
     ["site", "zanoski.com"],
     ["code", "most of it lives on gitlab.com/Zanoshky"],
   ];
@@ -757,7 +757,7 @@ function whoami({ narrow, H: HH }) {
   const W = narrow ? 400 : 830;
   const logoN = narrow ? 13 : 15;
   const H = narrow ? 120 + logoN * 10 + (lines + 5) * probe.ch * 1.3 : 64 + Math.max(logoN * 2 * probe.ch * 0.5, (lines + 4) * probe.ch * 1.3) + 26;
-  const s = new Svg(W, Math.round(HH || H), { fs, title: "whoami: Marko Zanoški, software architect and digital craftsman in Zagreb, Croatia. Stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. 20 apps on Google Play. Site zanoski.com, most code on gitlab.com/Zanoshky." });
+  const s = new Svg(W, Math.round(HH || H), { fs, title: "whoami: Marko Zanoški, software architect and digital craftsman in Zagreb, Croatia. Stack: Kotlin, Go, TypeScript, React, Next.js, NestJS, Unity. 24 apps on Google Play. Site zanoski.com, most code on gitlab.com/Zanoshky." });
   const { cw, ch } = s;
   const close = screen(s);
   s.add(rain(s, { density: 0.3, seed: 8 }));
@@ -884,7 +884,7 @@ const CARDS = [
   {
     id: "zanoski", name: "zanoski.com", tag: "home", domain: "zanoski.com",
     tagline: "Things I built and keep running",
-    facts: ["23 projects, each live and maintained", "69 games, 44 developer tools", "Piggy, Weky, Play Pulse and more"],
+    facts: ["30 projects, each live and maintained", "69 games, 44 developer tools", "Piggy, Weky, Play Pulse and more"],
     stack: "next.js · one grid", mosaic: diamond(19),
   },
 ];
