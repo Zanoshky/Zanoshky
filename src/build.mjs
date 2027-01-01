@@ -577,7 +577,7 @@ const BOOT = [
   ["twoshells", "twoshellshome.zanoski.com"],
   ["manual", "survival-guide.zanoski.com"],
   ["zell", "gitlab.com/Zanoshky"],
-  ["apps", "31 found"],
+  ["apps", "32 found"],
 ];
 
 const right0 = (narrow) => (narrow ? "github" : "github.com/Zanoshky");
@@ -884,7 +884,7 @@ const CARDS = [
   {
     id: "zanoski", name: "zanoski.com", tag: "home", domain: "zanoski.com",
     tagline: "Things I built and keep running",
-    facts: ["31 projects, each live and maintained", "69 games, 44 developer tools", "Piggy, Weky, Play Pulse and more"],
+    facts: ["32 projects, each live and maintained", "69 games, 44 developer tools", "Piggy, Weky, Play Pulse and more"],
     stack: "next.js · one grid", mosaic: diamond(19),
   },
 ];
